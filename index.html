@@ -88,12 +88,6 @@ if(window.wcs) {
       @supports not (zoom: 1) {
         #root { transform: scale(0.9); transform-origin: top center; width: 111.111%; margin-left: -5.555%; }
       }
-      .kakao-float, .email-float { position: fixed; right: 24px; z-index: 60; display: inline-flex; align-items: center; gap: 10px; padding: 14px 18px; border-radius: 999px; font-weight: 800; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.24); transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, color 0.2s ease; }
-      .kakao-float { bottom: 24px; background: #fee500; color: #191919; }
-      .email-float { bottom: 88px; border: 1px solid rgba(34, 211, 238, 0.45); background: rgba(2, 6, 23, 0.92); color: #ffffff; }
-      .kakao-float:hover, .email-float:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(0, 0, 0, 0.30); }
-      .email-float:hover { border-color: #22d3ee; color: #67e8f9; }
-      @media (max-width: 640px) { .kakao-float { right: 16px; bottom: 16px; padding: 13px 16px; } .email-float { right: 16px; bottom: 80px; padding: 13px 16px; } }
       /* Selected Projects: one compact, consistently filled artwork frame. */
       .projects-section { padding: 36px 0 48px; background: #020617; }
       .projects-heading { text-align: center; margin: 0; font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 900; letter-spacing: -.035em; line-height: 1.1; }
@@ -126,8 +120,6 @@ if(window.wcs) {
 </head>
 <body class="bg-slate-950 text-white antialiased selection:bg-cyan-500 selection:text-white">
     <div id="root"></div>
-    <a href="http://pf.kakao.com/_hswxiX/chat" class="kakao-float" target="_blank" rel="noopener noreferrer" aria-label="카카오톡으로 문의하기"><i class="fas fa-comment text-lg"></i><span>카카오톡 문의</span></a>
-    <a href="mailto:contact@asrec.co.kr" class="email-float" aria-label="이메일로 문의하기"><i class="fas fa-envelope text-lg"></i><span>이메일 문의</span></a>
     <script type="text/babel">
 
         const TEXT_CONTENT = {
